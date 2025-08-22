@@ -1,0 +1,362 @@
+[
+  {
+    "title": "Emlak",
+    "uri": "emlak",
+    "url": "https://www.sahibinden.com/kategori/emlak"
+  },
+  {
+    "title": "Konut",
+    "uri": "emlak-konut",
+    "url": "https://www.sahibinden.com/kategori/emlak-konut"
+  },
+  {
+    "title": "İş Yeri",
+    "uri": "is-yeri",
+    "url": "https://www.sahibinden.com/kategori/is-yeri"
+  },
+  {
+    "title": "Arsa",
+    "uri": "arsa",
+    "url": "https://www.sahibinden.com/kategori/arsa"
+  },
+  {
+    "title": "Konut Projeleri",
+    "uri": "emlak-projeler",
+    "url": "https://www.sahibinden.com/kategori/emlak-projeler"
+  },
+  {
+    "title": "Bina",
+    "uri": "bina",
+    "url": "https://www.sahibinden.com/kategori/bina"
+  },
+  {
+    "title": "Devre Mülk",
+    "uri": "devre-mulk",
+    "url": "https://www.sahibinden.com/kategori/devre-mulk"
+  },
+  {
+    "title": "Turistik Tesis",
+    "uri": "emlak-turistik-tesis",
+    "url": "https://www.sahibinden.com/kategori/emlak-turistik-tesis"
+  },
+  {
+    "title": "Vasıta",
+    "uri": "vasita",
+    "url": "https://www.sahibinden.com/kategori/vasita"
+  },
+  {
+    "title": "Otomobil",
+    "uri": "otomobil",
+    "url": "https://www.sahibinden.com/kategori/otomobil"
+  },
+  {
+    "title": "Arazi, SUV & Pickup",
+    "uri": "arazi-suv-pickup",
+    "url": "https://www.sahibinden.com/kategori/arazi-suv-pickup"
+  },
+  {
+    "title": "Elektrikli Araçlar",
+    "uri": "elektrikli-araclar",
+    "url": "https://www.sahibinden.com/kategori/elektrikli-araclar"
+  },
+  {
+    "title": "Motosiklet",
+    "uri": "motosiklet",
+    "url": "https://www.sahibinden.com/kategori/motosiklet"
+  },
+  {
+    "title": "Minivan & Panelvan",
+    "uri": "minivan-panelvan",
+    "url": "https://www.sahibinden.com/kategori/minivan-panelvan"
+  },
+  {
+    "title": "Ticari Araçlar",
+    "uri": "ticari-araclar",
+    "url": "https://www.sahibinden.com/kategori/ticari-araclar"
+  },
+  {
+    "title": "Kiralık Araçlar",
+    "uri": "kiralik-araclar",
+    "url": "https://www.sahibinden.com/kategori/kiralik-araclar"
+  },
+  {
+    "title": "Deniz Araçları",
+    "uri": "deniz-araclari",
+    "url": "https://www.sahibinden.com/kategori/deniz-araclari"
+  },
+  {
+    "title": "Hasarlı Araçlar",
+    "uri": "hasarli-araclar",
+    "url": "https://www.sahibinden.com/kategori/hasarli-araclar"
+  },
+  {
+    "title": "Karavan",
+    "uri": "karavan",
+    "url": "https://www.sahibinden.com/kategori/karavan"
+  },
+  {
+    "title": "Klasik Araçlar",
+    "uri": "klasik-araclar",
+    "url": "https://www.sahibinden.com/kategori/klasik-araclar"
+  },
+  {
+    "title": "Hava Araçları",
+    "uri": "hava-araclari",
+    "url": "https://www.sahibinden.com/kategori/hava-araclari"
+  },
+  {
+    "title": "ATV",
+    "uri": "atv",
+    "url": "https://www.sahibinden.com/kategori/atv"
+  },
+  {
+    "title": "UTV",
+    "uri": "utv",
+    "url": "https://www.sahibinden.com/kategori/utv"
+  },
+  {
+    "title": "Engelli Plakalı Araçlar",
+    "uri": "engelli-plakali-araclar",
+    "url": "https://www.sahibinden.com/kategori/engelli-plakali-araclar"
+  },
+  {
+    "title": "Yedek Parça, Aksesuar, Donanım & Tuning",
+    "uri": "yedek-parca-aksesuar-donanim-tuning",
+    "url": "https://www.sahibinden.com/kategori/yedek-parca-aksesuar-donanim-tuning"
+  },
+  {
+    "title": "Otomotiv Ekipmanları",
+    "uri": "otomotiv-ekipmanlari",
+    "url": "https://www.sahibinden.com/kategori/otomotiv-ekipmanlari"
+  },
+  {
+    "title": "Motosiklet Ekipmanları",
+    "uri": "motosiklet-ekipmanlari",
+    "url": "https://www.sahibinden.com/kategori/motosiklet-ekipmanlari"
+  },
+  {
+    "title": "Deniz Aracı Ekipmanları",
+    "uri": "deniz-araci-ekipmanlari",
+    "url": "https://www.sahibinden.com/kategori/deniz-araci-ekipmanlari"
+  },
+  {
+    "title": "İkinci El ve Sıfır Alışveriş",
+    "uri": "ikinci-el-ve-sifir-alisveris",
+    "url": "https://www.sahibinden.com/kategori/ikinci-el-ve-sifir-alisveris"
+  },
+  {
+    "title": "Bilgisayar",
+    "uri": "bilgisayar",
+    "url": "https://www.sahibinden.com/kategori/bilgisayar"
+  },
+  {
+    "title": "Cep Telefonu & Aksesuar",
+    "uri": "cep-telefonu-aksesuar",
+    "url": "https://www.sahibinden.com/kategori/cep-telefonu-aksesuar"
+  },
+  {
+    "title": "Fotoğraf & Kamera",
+    "uri": "fotograf-kamera",
+    "url": "https://www.sahibinden.com/kategori/fotograf-kamera"
+  },
+  {
+    "title": "Ev Dekorasyon",
+    "uri": "ev-dekorasyon",
+    "url": "https://www.sahibinden.com/kategori/ev-dekorasyon"
+  },
+  {
+    "title": "Ev Elektroniği",
+    "uri": "ev-elektronigi",
+    "url": "https://www.sahibinden.com/kategori/ev-elektronigi"
+  },
+  {
+    "title": "Elektrikli Ev Aletleri",
+    "uri": "elektrikli-ev-aletleri",
+    "url": "https://www.sahibinden.com/kategori/elektrikli-ev-aletleri"
+  },
+  {
+    "title": "Giyim & Aksesuar",
+    "uri": "giyim-aksesuar",
+    "url": "https://www.sahibinden.com/kategori/giyim-aksesuar"
+  },
+  {
+    "title": "Saat",
+    "uri": "saat",
+    "url": "https://www.sahibinden.com/kategori/saat"
+  },
+  {
+    "title": "Anne & Bebek",
+    "uri": "anne-bebek",
+    "url": "https://www.sahibinden.com/kategori/anne-bebek"
+  },
+  {
+    "title": "Kişisel Bakım & Kozmetik",
+    "uri": "kisisel-bakim-kozmetik",
+    "url": "https://www.sahibinden.com/kategori/kisisel-bakim-kozmetik"
+  },
+  {
+    "title": "Hobi & Oyuncak",
+    "uri": "hobi-oyuncak",
+    "url": "https://www.sahibinden.com/kategori/hobi-oyuncak"
+  },
+  {
+    "title": "Oyunculara Özel",
+    "uri": "oyunculara-ozel",
+    "url": "https://www.sahibinden.com/kategori/oyunculara-ozel"
+  },
+  {
+    "title": "Kitap, Dergi & Film",
+    "uri": "kitap-dergi-film",
+    "url": "https://www.sahibinden.com/kategori/kitap-dergi-film"
+  },
+  {
+    "title": "Müzik",
+    "uri": "muzik",
+    "url": "https://www.sahibinden.com/kategori/muzik"
+  },
+  {
+    "title": "Spor",
+    "uri": "spor",
+    "url": "https://www.sahibinden.com/kategori/spor"
+  },
+  {
+    "title": "Takı, Mücevher & Altın",
+    "uri": "taki-mucevher-altin",
+    "url": "https://www.sahibinden.com/kategori/taki-mucevher-altin"
+  },
+  {
+    "title": "Koleksiyon",
+    "uri": "koleksiyon",
+    "url": "https://www.sahibinden.com/kategori/koleksiyon"
+  },
+  {
+    "title": "Antika",
+    "uri": "antika",
+    "url": "https://www.sahibinden.com/kategori/antika"
+  },
+  {
+    "title": "Bahçe & Yapı Market",
+    "uri": "bahce-yapi-market",
+    "url": "https://www.sahibinden.com/kategori/bahce-yapi-market"
+  },
+  {
+    "title": "Teknik Elektronik",
+    "uri": "teknik-elektronik",
+    "url": "https://www.sahibinden.com/kategori/teknik-elektronik"
+  },
+  {
+    "title": "Ofis & Kırtasiye",
+    "uri": "ofis-kirtasiye",
+    "url": "https://www.sahibinden.com/kategori/ofis-kirtasiye"
+  },
+  {
+    "title": "Yiyecek & İçecek",
+    "uri": "yiyecek-icecek",
+    "url": "https://www.sahibinden.com/kategori/yiyecek-icecek"
+  },
+  {
+    "title": "Diğer Her Şey",
+    "uri": "diger-her-sey",
+    "url": "https://www.sahibinden.com/kategori/diger-her-sey"
+  },
+  {
+    "title": "İş Makineleri & Sanayi",
+    "uri": "is-makineleri-sanayi",
+    "url": "https://www.sahibinden.com/kategori/is-makineleri-sanayi"
+  },
+  {
+    "title": "İş Makineleri",
+    "uri": "is-makineleri",
+    "url": "https://www.sahibinden.com/kategori/is-makineleri"
+  },
+  {
+    "title": "Tarım Makineleri",
+    "uri": "tarim-makineleri",
+    "url": "https://www.sahibinden.com/kategori/tarim-makineleri"
+  },
+  {
+    "title": "Sanayi",
+    "uri": "sanayi",
+    "url": "https://www.sahibinden.com/kategori/sanayi"
+  },
+  {
+    "title": "Elektrik & Enerji",
+    "uri": "elektrik-enerji",
+    "url": "https://www.sahibinden.com/kategori/elektrik-enerji"
+  },
+  {
+    "title": "Özel Ders Verenler",
+    "uri": "ozel-ders-verenler",
+    "url": "https://www.sahibinden.com/kategori/ozel-ders-verenler"
+  },
+  {
+    "title": "İş İlanları",
+    "uri": "is-ilanlari",
+    "url": "https://www.sahibinden.com/kategori/is-ilanlari"
+  },
+  {
+    "title": "Hayvanlar Alemi",
+    "uri": "hayvanlar-alemi",
+    "url": "https://www.sahibinden.com/kategori/hayvanlar-alemi"
+  },
+  {
+    "title": "Evcil Hayvanlar",
+    "uri": "hayvanlar-alemi-evcil-hayvanlar",
+    "url": "https://www.sahibinden.com/kategori/hayvanlar-alemi-evcil-hayvanlar"
+  },
+  {
+    "title": "Akvaryum Balıkları",
+    "uri": "hayvanlar-alemi-akvaryum-baliklari",
+    "url": "https://www.sahibinden.com/kategori/hayvanlar-alemi-akvaryum-baliklari"
+  },
+  {
+    "title": "Aksesuarlar",
+    "uri": "hayvanlar-alemi-aksesuarlar",
+    "url": "https://www.sahibinden.com/kategori/hayvanlar-alemi-aksesuarlar"
+  },
+  {
+    "title": "Bakım Ürünleri",
+    "uri": "hayvanlar-alemi-bakim-urunleri",
+    "url": "https://www.sahibinden.com/kategori/hayvanlar-alemi-bakim-urunleri"
+  },
+  {
+    "title": "Yem & Mama",
+    "uri": "hayvanlar-alemi-yem-mama",
+    "url": "https://www.sahibinden.com/kategori/hayvanlar-alemi-yem-mama"
+  },
+  {
+    "title": "Kümes Hayvanları",
+    "uri": "hayvanlar-alemi-kumes-hayvanlari",
+    "url": "https://www.sahibinden.com/kategori/hayvanlar-alemi-kumes-hayvanlari"
+  },
+  {
+    "title": "Büyükbaş Hayvanlar",
+    "uri": "hayvanlar-alemi-buyukbas-hayvanlar",
+    "url": "https://www.sahibinden.com/kategori/hayvanlar-alemi-buyukbas-hayvanlar"
+  },
+  {
+    "title": "Küçükbaş Hayvanlar",
+    "uri": "hayvanlar-alemi-kucukbas-hayvanlar",
+    "url": "https://www.sahibinden.com/kategori/hayvanlar-alemi-kucukbas-hayvanlar"
+  },
+  {
+    "title": "Deniz Canlıları",
+    "uri": "hayvanlar-alemi-deniz-canlilari",
+    "url": "https://www.sahibinden.com/kategori/hayvanlar-alemi-deniz-canlilari"
+  },
+  {
+    "title": "Sürüngenler",
+    "uri": "hayvanlar-alemi-surungenler",
+    "url": "https://www.sahibinden.com/kategori/hayvanlar-alemi-surungenler"
+  },
+  {
+    "title": "Böcekler",
+    "uri": "hayvanlar-alemi-bocekler",
+    "url": "https://www.sahibinden.com/kategori/hayvanlar-alemi-bocekler"
+  },
+  {
+    "title": "Tüm Projeleri göster",
+    "uri": "emlak-projeler/",
+    "url": "https://www.sahibinden.com/kategori/emlak-projeler/"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://www.sahibinden.com/ilan/vasita-otomobil-bmw-acil-satilik-1266165384/detay",
+    "price": "710.000 TL",
+    "properties": {
+      "İlan No": "1266165384",
+      "İlan Tarihi": "21 Ağustos 2025",
+      "Marka": "BMW",
+      "Seri": "3 Serisi",
+      "Model": "320d M Sport",
+      "Yıl": "2010",
+      "Yakıt Tipi": "Dizel",
+      "Vites": "Otomatik",
+      "Araç Durumu": "İkinci El",
+      "KM": "296.000",
+      "Kasa Tipi": "Sedan",
+      "Motor Gücü": "177 hp",
+      "Motor Hacmi": "1995 cc",
+      "Çekiş": "Arkadan İtiş",
+      "Renk": "Beyaz",
+      "Garanti": "Hayır",
+      "Ağır Hasar Kayıtlı": "Hayır",
+      "Plaka / Uyruk": "Türkiye (TR) Plakalı",
+      "Kimden": "Sahibinden",
+      "Takas": "Evet"
+    },
+    "valueAffectingProperties": {
+      "rawProperties": {
+        "property_1": "OrijinalLokal BoyalıBoyalıDeğişen",
+        "property_2": "Orijinal",
+        "property_3": "Lokal Boyalı",
+        "property_4": "Boyalı",
+        "property_5": "Değişen",
+        "property_6": "D D B LB D B LB"
+      },
+      "paintAnalysis": {
+        "codes": {
+          "D": 3,
+          "B": 2,
+          "LB": 2
+        },
+        "totalParts": 7,
+        "rawText": "D D B LB D B LB"
+      }
+    }
+  }
+]
